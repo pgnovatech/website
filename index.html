@@ -1,165 +1,445 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PGNova Technologies</title>
+
+<title>PGNova Technologies | Building Secure Foundations for Intelligent Applications</title>
+
+<meta name="description" content="PGNova Technologies designs secure application frameworks, intelligent automation platforms, and cloud-native solutions that help organizations innovate with confidence.">
+
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 
 <style>
-body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-    background: #0f172a;
-    color: white;
+
+:root{
+    --navy:#0F172A;
+    --blue:#2563EB;
+    --cyan:#06B6D4;
+    --slate:#64748B;
+    --light:#F8FAFC;
+    --white:#FFFFFF;
 }
 
-.container {
-    max-width: 1000px;
-    margin: auto;
-    padding: 80px 20px;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-.logo {
-    font-size: 2rem;
-    font-weight: 700;
-    letter-spacing: 2px;
+html{
+    scroll-behavior:smooth;
 }
 
-.logo span {
-    color: #38bdf8;
+body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    background:var(--light);
+    color:var(--navy);
+    line-height:1.7;
 }
 
-.hero {
-    padding: 100px 0;
+.container{
+    width:min(92%,1200px);
+    margin:auto;
 }
 
-.hero h1 {
-    font-size: 3.5rem;
-    margin-bottom: 20px;
+header{
+    background:
+        linear-gradient(
+            135deg,
+            #0F172A 0%,
+            #1E3A8A 50%,
+            #2563EB 100%
+        );
+
+    color:white;
+    padding:50px 20px 100px;
+    text-align:center;
 }
 
-.hero p {
-    font-size: 1.25rem;
-    line-height: 1.7;
-    color: #cbd5e1;
-    max-width: 750px;
+.logo-wrapper{
+    margin-bottom:35px;
 }
 
-.button {
-    display: inline-block;
-    margin-top: 30px;
-    padding: 14px 28px;
-    background: #2563eb;
-    color: white;
-    text-decoration: none;
-    border-radius: 8px;
-    font-weight: 600;
+.logo{
+    max-width:320px;
+    width:100%;
+    height:auto;
 }
 
-.section {
-    margin-top: 80px;
+.hero h1{
+    font-size:clamp(2.4rem,5vw,4.6rem);
+    line-height:1.15;
+    margin-bottom:25px;
 }
 
-.section h2 {
-    color: #38bdf8;
+.hero p{
+    max-width:850px;
+    margin:auto;
+    font-size:1.2rem;
+    color:#E2E8F0;
 }
 
-.card {
-    background: #1e293b;
-    padding: 25px;
-    border-radius: 12px;
-    margin-top: 20px;
+.buttons{
+    margin-top:40px;
 }
 
-.footer {
-    margin-top: 120px;
-    padding-top: 30px;
-    border-top: 1px solid #334155;
-    color: #94a3b8;
-    font-size: 0.9rem;
+.btn{
+    display:inline-block;
+    padding:16px 30px;
+    margin:8px;
+    border-radius:12px;
+    text-decoration:none;
+    transition:.3s ease;
+    font-weight:600;
 }
+
+.btn-primary{
+    background:white;
+    color:var(--navy);
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+}
+
+.btn-secondary{
+    border:1px solid rgba(255,255,255,.6);
+    color:white;
+}
+
+.btn-secondary:hover{
+    background:rgba(255,255,255,.1);
+}
+
+section{
+    padding:90px 0;
+}
+
+.section-heading{
+    text-align:center;
+    margin-bottom:55px;
+}
+
+.section-heading h2{
+    font-size:2.2rem;
+    margin-bottom:12px;
+}
+
+.section-heading p{
+    color:var(--slate);
+}
+
+.cards{
+    display:grid;
+    gap:25px;
+    grid-template-columns:
+        repeat(auto-fit,minmax(280px,1fr));
+}
+
+.card{
+    background:white;
+    padding:32px;
+    border-radius:18px;
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.06);
+}
+
+.card h3{
+    color:var(--blue);
+    margin-bottom:15px;
+}
+
+.vision{
+    background:white;
+}
+
+.vision-content{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+    font-size:1.15rem;
+}
+
+.principles{
+    background:#EDF4FF;
+}
+
+.principles-grid{
+    display:grid;
+    gap:18px;
+    grid-template-columns:
+        repeat(auto-fit,minmax(240px,1fr));
+}
+
+.principle{
+    background:white;
+    padding:22px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:
+        0 4px 12px rgba(0,0,0,.05);
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact-card{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    max-width:700px;
+    margin:auto;
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.08);
+}
+
+.contact a{
+    text-decoration:none;
+    color:var(--blue);
+}
+
+footer{
+    background:var(--navy);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+footer p{
+    margin-top:12px;
+    color:#CBD5E1;
+}
+
+@media(max-width:768px){
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    .btn{
+        display:block;
+        width:100%;
+        max-width:300px;
+        margin:12px auto;
+    }
+
+    .logo{
+        max-width:250px;
+    }
+}
+
 </style>
+
 </head>
 
 <body>
 
+<header>
+
 <div class="container">
 
-    <div class="logo">
-        PG<span>Nova</span> Technologies
-    </div>
+<div class="logo-wrapper">
+    <img
+        src="images/pgnova-logo.svg"
+        alt="PGNova Technologies"
+        class="logo">
+</div>
 
-    <section class="hero">
-        <h1>Building Secure Foundations for Intelligent Applications</h1>
+<div class="hero">
 
-        <p>
-            PGNova Technologies is focused on developing modern application
-            frameworks, intelligent automation platforms, and cloud-native
-            solutions that help organizations accelerate innovation,
-            strengthen security, and simplify software development.
-        </p>
+<h1>
+Building Secure Foundations for Intelligent Applications
+</h1>
 
-        <a class="button" href="mailto:info@pgnovatech.com">
-            Contact Us
-        </a>
-    </section>
+<p>
+PGNova Technologies designs modern application frameworks,
+intelligent automation platforms, and secure cloud-native
+solutions that help organizations innovate faster,
+scale confidently, and operate securely.
+</p>
 
-    <section class="section">
-        <h2>What We're Building</h2>
+<div class="buttons">
 
-        <div class="card">
-            <h3>Application Frameworks</h3>
-            <p>
-                Modern software foundations designed for scalability,
-                security, and rapid development.
-            </p>
-        </div>
+<a href="mailto:info@pgnovatech.com"
+   class="btn btn-primary">
+   Contact Us
+</a>
 
-        <div class="card">
-            <h3>Intelligent Automation</h3>
-            <p>
-                AI-powered capabilities that improve operational efficiency
-                and decision-making.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Security by Design</h3>
-            <p>
-                Architectures built with cybersecurity, governance,
-                and resilience from the outset.
-            </p>
-        </div>
-    </section>
-
-    <section class="section">
-        <h2>Our Vision</h2>
-
-        <p>
-            We believe organizations should spend less time reinventing
-            technology foundations and more time creating business value.
-            PGNova Technologies aims to provide secure, scalable, and
-            intelligent platforms that accelerate digital transformation.
-        </p>
-    </section>
-
-    <section class="section">
-        <h2>Contact</h2>
-
-        <p>
-            Email: info@pgnovatech.com
-        </p>
-
-        <p>
-            Location: New York, USA
-        </p>
-    </section>
-
-    <div class="footer">
-        © 2026 PGNova Technologies. All Rights Reserved.
-    </div>
+<a href="#vision"
+   class="btn btn-secondary">
+   Learn More
+</a>
 
 </div>
+
+</div>
+
+</div>
+
+</header>
+
+<section>
+
+<div class="container">
+
+<div class="section-heading">
+<h2>What We Build</h2>
+<p>
+Engineering foundations for the next generation of intelligent applications.
+</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Application Frameworks</h3>
+<p>
+Modern software foundations engineered for scalability,
+maintainability, security, and rapid delivery.
+</p>
+</div>
+
+<div class="card">
+<h3>AI Integration Platforms</h3>
+<p>
+Practical AI solutions that integrate intelligence,
+automation, and decision support into enterprise workflows.
+</p>
+</div>
+
+<div class="card">
+<h3>Enterprise Architecture</h3>
+<p>
+Technology blueprints that align innovation,
+governance, security, and long-term business growth.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="vision" class="vision">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>Our Vision</h2>
+</div>
+
+<div class="vision-content">
+
+<p>
+Organizations should spend less time rebuilding technical
+foundations and more time creating business value.
+</p>
+
+<br>
+
+<p>
+PGNova Technologies is building secure, scalable,
+and intelligent platforms that accelerate digital
+transformation and simplify software development.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="principles">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>Technology Principles</h2>
+</div>
+
+<div class="principles-grid">
+
+<div class="principle">
+Security by Design
+</div>
+
+<div class="principle">
+Cloud-Native Architecture
+</div>
+
+<div class="principle">
+AI-Ready Foundations
+</div>
+
+<div class="principle">
+Scalable Enterprise Platforms
+</div>
+
+<div class="principle">
+Developer Productivity
+</div>
+
+<div class="principle">
+Long-Term Maintainability
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<div class="container">
+
+<div class="section-heading">
+<h2>Contact</h2>
+</div>
+
+<div class="contact-card">
+
+<p>
+For partnership, technology, and collaboration inquiries:
+</p>
+
+<br>
+
+<p>
+<a href="mailto:info@pgnovatech.com">
+info@pgnovatech.com
+</a>
+</p>
+
+<br>
+
+<p>
+New York, USA
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>PGNova Technologies</h3>
+
+<p>
+Building Secure Foundations for Intelligent Applications
+</p>
+
+<p>
+© 2026 PGNova Technologies. All Rights Reserved.
+</p>
+
+</footer>
 
 </body>
 </html>
